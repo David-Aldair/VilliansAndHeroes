@@ -2,9 +2,9 @@ package com.pluralsight;
 
 import java.util.Random;
 
-public class SuperVillian extends SuperPerson {
+public class SuperVillain extends SuperPerson {
 
-    public SuperVillian(String name, int health, int evilLevel){
+    public SuperVillain(String name, int health, int evilLevel){
 
         super(name, health);
 
